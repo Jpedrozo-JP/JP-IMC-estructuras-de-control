@@ -27,7 +27,10 @@
 
         Console.WriteLine("Ingrese su altura (m)");
         Double altura = Double.Parse(Console.ReadLine());
-        
+
         Persona persona = new Persona(nombre, apellido, edad, cedula, correo, telefono, peso, altura);
+         
+        calculo_IMC calculadora = new calculo_IMC();
+        calculadora.clasificacion(persona);
     }
 }

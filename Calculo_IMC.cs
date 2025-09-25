@@ -2,16 +2,23 @@
 
 public class calculo_IMC
 {
-    public double calcularIMC(Persona persona)
+    public double CalcularIMC(Persona persona)
     {
-        return Math.Round(persona.Peso / (persona.Altura * persona.Altura));
+        if (persona.Altura <= 0) return 0;
+        return Math.Round(persona.Peso / (persona.Altura * persona.Altura),2);
 
     }
 
     public void clasificacion(Persona persona)
     {
 
-        double imc = calcularIMC(persona);
+        double imc = CalcularIMC(persona);
+        if (imc <= 0)
+        {
+            Console.WriteLine("No se puede calcular el IMC con las datos ingresados");
+            return;
+        }
+
         String composicionCorporal = "";
         String riesgo = "";
 
@@ -50,13 +57,6 @@ public class calculo_IMC
         Console.WriteLine("Su IMC es de " + imc);
         Console.WriteLine("Su composicion corporal es " + composicionCorporal);
         Console.WriteLine(riesgo);
-
-
-
-
     }
-
-
-
 
 }

@@ -1,7 +1,6 @@
 
 public class Persona
 {
-
    public string Nombre { get; set; }
     public string Apellido { get; set; }
     public byte Edad { get; set; }
