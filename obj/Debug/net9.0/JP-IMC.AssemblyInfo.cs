@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JP-IMC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+321448cf92e19b6f143fbf51926ba0256300b7c9")]
 [assembly: System.Reflection.AssemblyProductAttribute("JP-IMC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JP-IMC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
